@@ -48,6 +48,20 @@ Converted to log time, the PowerShell session starts about 20 seconds after the 
 - The EDR-Freeze binary hash is flagged as malicious on VirusTotal.
 - `tvnserver.exe` running on a server where remote access should be via managed RDP only.
 
+### Screenshots
+
+Brute force followed by a successful RDP logon (4625 → 4624 type 10):
+
+![RDP brute force and successful logon](../images/SOC344-rdp-logons.png)
+
+PowerShell launched by `RuntimeBroker.exe` at the start of the session:
+
+![PowerShell with RuntimeBroker parent](../images/SOC344-powershell-parent.png)
+
+Process tree on WS-Prod-02: EDR-Freeze → WerFaultSecure against Defender's PID, and TightVNC starting:
+
+![Endpoint process tree](../images/SOC344-process-tree.png)
+
 ## IOCs
 
 | Type | Value | Notes |
