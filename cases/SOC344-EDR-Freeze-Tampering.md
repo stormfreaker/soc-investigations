@@ -21,6 +21,10 @@ An external IP brute-forced RDP on WS-Prod-02 and gained an interactive session.
 - Child process: `WerFaultSecure.exe /h /pid 6080`
 - Target: Microsoft Defender (PID 6080)
 
+### Alert screenshot
+
+![SOC344 alert details](../images/SOC344-alert.png)
+
 ## Investigation timeline
 
 Note: the log management timestamps and the endpoint clock differ by two hours (endpoint = log time + 2h). I kept each source's own time and noted which one it is.
